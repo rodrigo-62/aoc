@@ -1,0 +1,4 @@
+Seed: cwnfmhvt
+Password start: 1347
+Password length: 16
+
