@@ -56,7 +56,6 @@ def part_2(data):
         aux -= 2
 
     offset = len(last) - last_needed_len
-    print(offset)
     return "".join(last[offset : offset + passlen])
 
 
